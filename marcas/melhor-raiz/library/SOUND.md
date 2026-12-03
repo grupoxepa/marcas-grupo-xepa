@@ -1,0 +1,2 @@
+# Assinatura sonora
+Criar ou licenciar beat boom bap/punk 100–115 BPM como referência, bateria seca, baixo curto. Fixar mix após gravação da voz. Criar cues originais: papel rasgado, lambe colado, GRÁTIS (impacto seco), RAIZ (carimbo firme), NÃO É RAIZ (carimbo diferente, sem ridicularizar), virada para episódio (papel + scratch). Não há WAVs neste commit. Registrar direitos, arquivos e duração. Diálogo sempre prioritário; evitar clipping. Não sintetizar a voz do apresentador sem autorização.
