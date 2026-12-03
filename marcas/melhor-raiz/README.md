@@ -13,3 +13,7 @@ v1 é a especificação de produção, não uma biblioteca renderizada. O KV pes
 
 ## Biblioteca RAIZ EDITING SYSTEM
 Leia `marcas/melhor-raiz/library/README.md`, `catalog.json`, `SOUND.md` e o manifesto de exemplo dentro de `library/`. Reutilize `components.js` e `components.css` com adaptador temporal do Hyperframes instalado. Há 53 presets iniciais compartilhando primitivas; inspecione e adapte ao KV oficial, valide a renderização e legibilidade. Não confunda preview com arte final. A vinheta oficial é obrigatória, mas o render aprovado depende do MOV RAIZ correto, locução e KV local. Não simule esses assets. Use apenas recursos motivados pelo conteúdo; não aplique todos os presets em um episódio.
+
+
+## Regra prioritária de entrada
+Leia `marcas/melhor-raiz/FOLDER-WORKFLOW.md`. Esta regra prevalece sobre qualquer orientação anterior conflitante: apenas o caminho da pasta é obrigatório, os vídeos numerados têm ordem soberana e o agente executa todo o restante. Não antecipar clipes para criar hook nem solicitar briefing redundante.
