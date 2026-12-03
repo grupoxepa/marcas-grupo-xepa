@@ -7,3 +7,6 @@ Material bruto: [pasta/anexos]
 Duração alvo: [opcional]
 Observações: [opcional]
 O restante segue o KV; não solicite novamente decisões já documentadas.
+
+## Biblioteca RAIZ EDITING SYSTEM
+Leia `marcas/melhor-raiz/library/README.md`, `catalog.json`, `SOUND.md` e o manifesto de exemplo dentro de `library/`. Reutilize `components.js` e `components.css` com adaptador temporal do Hyperframes instalado. Há 53 presets iniciais compartilhando primitivas; inspecione e adapte ao KV oficial, valide a renderização e legibilidade. Não confunda preview com arte final. A vinheta oficial é obrigatória, mas o render aprovado depende do MOV RAIZ correto, locução e KV local. Não simule esses assets. Use apenas recursos motivados pelo conteúdo; não aplique todos os presets em um episódio.
