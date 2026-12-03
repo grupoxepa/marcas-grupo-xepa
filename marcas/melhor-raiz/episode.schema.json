@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Melhor Raiz — episódio",
+  "type": "object",
+  "required": [
+    "media"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string"
+    },
+    "product": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "media": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "brand_kit": {
+      "type": "string"
+    },
+    "official_intro": {
+      "type": "string"
+    },
+    "approved_intro_render": {
+      "type": "string"
+    },
+    "podrao_archive": {
+      "type": "string"
+    },
+    "target_duration_seconds": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "notes": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "default": "9:16"
+    },
+    "publish": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}
