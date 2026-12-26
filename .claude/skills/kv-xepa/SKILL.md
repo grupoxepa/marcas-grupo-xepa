@@ -5,6 +5,10 @@ description: Identidade visual (KV) do XEPA, restaurante de parrilla, burger e c
 
 # KV · XEPA (XEPA ELEGANTE)
 
+## Prioridade — padrão ANO 2 (26/12/2026)
+Antes de criar qualquer peça, ler `marcas/xepa/KV-ANO-2-REFERENCIA.md` e `marcas/xepa/BIBLIA-CRIATIVA.md`. Nesta branch, esses documentos prevalecem quando as regras históricas abaixo divergem (inclusive paleta, origem de ilustrações e critérios tipográficos). Shackleton Test não é fonte liberada para produção; usar Harmond licenciada para selos enquanto a versão completa/licença não forem verificadas. O acervo original de Thobias Daneluz é a fonte de referência ilustrada. Não alterar o CSS do site automaticamente. A Bíblia está em validação, e as provas visuais exigem aprovação antes de publicação em escala.
+
+
 **O melhor burger de São Paulo** · drinks autorais & média gastronomia · Santa Cecília · desde 2023.
 Eleito melhor hambúrguer de SP e 2º melhor do Brasil (Hambúrguer Perfeito). Instagram: **@xepabr** · www.xepa.cc
 
