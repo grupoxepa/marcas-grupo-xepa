@@ -1,4 +1,4 @@
-# XEPA — Bíblia da Inevitabilidade / protocolo de produção v0.1
+# XEPA — Bíblia da Inevitabilidade / protocolo de produção v0.2
 Estado: referência Ano 2 decidida; protocolo de produção em validação; não equivale a aprovação das artes de teste.
 Leia primeiro [KV-ANO-2-REFERENCIA.md](KV-ANO-2-REFERENCIA.md).
 
@@ -12,7 +12,7 @@ Acervo privado de produção: pasta de origem fornecida pelo responsável. Não 
 
 ## Tipografia: gate obrigatório
 PDF Ano 2 incorpora Harmond SemiBold Condensed e Brandon Grotesque Light. Arquivos OTF correspondentes identificados no Drive. Harmond: manchetes, títulos, preços; Brandon Light: corpo, descrição, textos auxiliares. Shackleton Condensed: família complementar de selos, não incorporada no PDF Ano 2.
-Em 26/12/2026, sete OTF Shackleton Test recebidos e inspecionados: Condensed, Condensed Italic, Narrow, Narrow Italic, Regular, Wide, Wide Italic. Todos têm 66 entradas no cmap e não contêm os caracteres portugueses acentuados testados (áàâãéêíóôõúüç e maiúsculas); o Condensed também não tem !?:;. Nenhum apresenta campo de licença nos metadados examinados. Isso não prova ausência de licença, mas impede assumir licença ou cobertura integral. Para produção pública exigir versão completa licenciada e teste de caracteres. Até lá, selos em Harmond oficial licenciada; nenhuma substituição silenciosa, nenhuma fonte de teste em produção.
+Em 26/12/2026, sete OTF Shackleton Test recebidos e inspecionados: Condensed, Condensed Italic, Narrow, Narrow Italic, Regular, Wide, Wide Italic. Todos têm 66 entradas no cmap e não contêm os caracteres portugueses acentuados testados (áàâãéêíóôõúüç e maiúsculas); o Condensed também não tem !?:;. Nenhum apresenta campo de licença nos metadados examinados. Isso não prova ausência de licença, mas impede assumir licença ou cobertura integral. Lierson autorizou o uso dos arquivos Shackleton do acervo em 26/12/2026. A versão Condensed renomeada no Drive foi lida e confirma o nome interno Shackleton Test Condensed. Usar Shackleton nas provas internas e em selos curtos quando houver cobertura integral dos caracteres, sem remover acentos ou modificar a fonte. Ex.: FOGO, MENU, DESDE 2023 (verificar glyphs antes de renderizar). Se algum caractere faltar, compor o selo inteiro em Harmond, registrar a substituição e preservar a ortografia. Para publicação, verificar direitos aplicáveis; autorização interna não substitui licença do titular.
 Pré-render: verificar licença aplicável, família/peso real carregados, cobertura Unicode integral do texto e ausência de fallback. Não extrair fonte do PDF, não redesenhar logo, não incluir binários comerciais no Git público.
 
 ## Cores e linguagem
@@ -37,8 +37,8 @@ Claude: ler este protocolo, selecionar assets aprovados, escrever copy, montar l
 Comparar versões do mesmo brief variando um parâmetro de cada vez, então testar em novos assuntos. Provas geradas não equivalem a aprovadas. XEPA Score proposto >=90/100: fidelidade 20, tipografia/composição 15, reconhecimento sem logo 20, originalidade 15, acabamento 10, clareza 10, território 10. Veto independente de pontuação: logo redesenhado, fonte errada/fallback, anatomia quebrada, erro factual/ortográfico, direitos não confirmados. Registrar aprovação humana de Lierson e, para novos derivados de ilustração quando necessário, revisão do Thobias. Testar reconhecimento sem logo com público, medir e registrar amostra e resultado; não presumir desempenho.
 
 ## Pendências para v1.0
-- Confirmar licenças das fontes comerciais e variante completa de Shackleton; validar fontes no ambiente real do robô.
-- Inventariar e inspecionar acervo original de Thobias, confirmar permissões para uso em ferramentas de IA; catalogar originais e derivados separadamente.
+- Validar fontes no ambiente real do robô; Shackleton disponível para provas com cobertura limitada. Confirmar direitos aplicáveis antes da publicação; versão completa desejável, não bloqueia provas internas.
+- Pasta do acervo Thobias confirmada por Lierson; inventário inicial em [INVENTARIO-ACERVO.md](INVENTARIO-ACERVO.md). Inspecionar visualmente e validar autoria e permissões por ativo; catalogar originais e derivados separadamente.
 - Verificar logo vetorial/PNG, molduras, faixas, texturas e referências limpas, registrar caminhos privados e hashes dos ativos.
 - Produzir e aprovar P01–P06; calibrar perfis Midjourney com resultados reais; registrar galeria de aprovados e reprovados.
 - Definir assinatura sonora/licenças, implementar componentes motion e verificar renders.
