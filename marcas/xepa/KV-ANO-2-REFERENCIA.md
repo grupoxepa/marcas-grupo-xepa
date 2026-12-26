@@ -19,7 +19,7 @@ São valores RGB derivados do PDF; confirmar as cores-mestre de impressão nos a
 
 ## Acervo
 
-A pasta de origem no Drive fornecida por Lierson contém FONTS, SVG, XEPA/ANO 2, originais de logo, caixas, faixas, textura_menu.tif e ilustrações. Encontrados Harmond-SemiBoldCondensed.otf e Brandon_light.otf; a família Shackleton aparece em arquivos ShackletonTest, não consta nas fontes incorporadas deste PDF e exige confirmação de licença antes de produção. Não redistribuir fontes comerciais no repositório público. A localização do acervo deve ser configurada no ambiente privado de produção.
+A pasta de origem no Drive fornecida por Lierson contém FONTS, SVG, XEPA/ANO 2, originais de logo, caixas, faixas, textura_menu.tif e ilustrações. Encontrados Harmond-SemiBoldCondensed.otf e Brandon_light.otf; a família Shackleton é referência complementar autorizada por Lierson para provas internas; não consta nas fontes incorporadas deste PDF. O arquivo Condensed no Drive, mesmo renomeado, contém o nome interno Shackleton Test Condensed e tem cobertura limitada. A autorização do responsável não comprova licença do titular. Consultar a Bíblia para as regras de uso. Não redistribuir fontes comerciais no repositório público. A localização do acervo deve ser configurada no ambiente privado de produção.
 
 ## Expansão editorial e audiovisual
 
@@ -30,3 +30,6 @@ Thobias Daneluz é o ilustrador e criador oficial; usar prioritariamente seu ace
 Midjourney: criar ativos ou estudos de composição a partir de referências aprovadas; fontes, logotipo, textos, cores finais e composição verificável devem ser aplicados por ferramentas de layout com os arquivos oficiais. Motion deve reutilizar essa biblioteca. Testes visuais e parâmetros de geração ainda não validados; a Bíblia definitiva depende de aprovação das provas.
 
 O cardápio histórico é referência de estética, não fonte atual de preços, pratos, equipe ou operação.
+
+## Acervo confirmado em 26/12/2026
+Lierson identificou a pasta-mãe Ano 2 também como o acervo de Thobias Daneluz. A listagem contém 55 entradas diretas e subpastas; a autoria individual e a seleção visual ainda devem ser verificadas. Ver [INVENTARIO-ACERVO.md](INVENTARIO-ACERVO.md). As duas pastas Drive (acervo e Shackleton) ficam configuradas privadamente no ambiente de produção.
