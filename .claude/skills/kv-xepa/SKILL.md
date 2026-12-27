@@ -80,6 +80,22 @@ Fonte da verdade: cardápio `mennu_xepa_final_setembro_CORTE_2026` (InDesign, Dr
 
 **Anexar junto:** `marcas/xepa/kv/referencias-estilo/xepa-traco-jamon-zoom.jpg`, `marcas/xepa/kv/referencias-estilo/xepa-traco-diogo-zoom.jpg`, `marcas/xepa/kv/referencias-estilo/xepa-traco-cavalo-prato.jpg`, `marcas/xepa/kv/referencias-estilo/xepa-layout-caixa-faixa-pontilhado.jpg` (para peças com layout).
 
+## Vídeos da casa (pasta oficial)
+[XEPA/MIDIA/VIDEOS/2025](https://drive.google.com/drive/folders/1WR-e1jGfjufEW5aIy0dB93aQN_wv9rhJ), no Drive falecomxepa: takes verticais em 4K do menu de agosto de 2025, separados por prato. Pedido do dono em 27/12/2026: usar esse material sempre que a peça tiver vídeo.
+
+**O que fazer com ele**
+- **Vídeo de receita:** os TAKE de um prato, na ordem do preparo ou da montagem, com os ingredientes na tela. Ingrediente, medida e modo de fazer saem da ficha técnica ou do cardápio, nunca de suposição.
+- **Série sobre os pratos:** um prato por episódio, com os TAKE dele e a FALA que o acompanha.
+- **Depoimento dos sócios:** os arquivos FALA, com o áudio original e legenda. Nunca trocar a voz nem cortar de um jeito que mude o sentido.
+- **Institucional:** mesa, neon, equipe e brinde como b-roll.
+
+**Regras**
+- **Está cru (Sony S-Log3): pálido e sem contraste. Nunca publicar sem corrigir a cor.** `python .claude/skills/kv-xepa/scripts/cor.py "ARROZ DE FRALDINHA - TAKE 03" saida.mp4 --de 2 --dura 4` aplica o LUT oficial da câmera, sobe a luz e entrega em 1080 × 1920. Para depoimento, acrescente `--som`.
+- Conferir um quadro: branco do prato limpo, gema laranja, verde sem fluorescência, pele natural. Comida apagada pede `--luz` maior.
+- Pasta com SAIU DO MENU não vira anúncio de prato à venda. Conferir o cardápio atual antes de publicar qualquer prato.
+- `_ORIGINAIS DA CÂMERA` são cópias e metadados: não usar.
+- Os vídeos ficam no Drive. Este repositório é público e não recebe vídeo, áudio nem o LUT.
+
 ## Assets (`marcas/xepa/`)
 - `logos/xepa-logo-verde.png`: logo verde texturizado (transparente, 2000 px) · `logos/xepa-logo.png`: versão musgo.
 - `kv/moldura-caixa.png`: moldura fina com cantos em degrau (transparente) · `kv/faixa-verde.png`: faixa de destaque (transparente).
