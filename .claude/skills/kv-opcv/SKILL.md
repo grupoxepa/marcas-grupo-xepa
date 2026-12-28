@@ -1,17 +1,28 @@
 ---
 name: kv-opcv
-description: Identidade visual (KV) do Ó Pro Cê Vê (OPCV), boteco mineiro contemporâneo na Vila Buarque (São Paulo), do Grupo XEPA. KV = EXATAMENTE a estética das peças do Thobias (cartaz serigráfico em papel creme, vermelho + azul + teal, sobreposição de tinta, títulos com sombra azul-clara). Use ao criar posts, cartazes, rótulos, cardápios, ilustrações ou qualquer peça do OPCV. Traz paleta medida nos PSDs, fontes exatas e alternativas, 4 modelos de peça com medidas, guia de estilo de ilustração, prompt pronto (pt-BR/EN) e referências para anexar.
+description: Identidade visual (KV) do Ó Pro Cê Vê (OPCV), buteco mineiro contemporâneo na Vila Buarque (São Paulo), do Grupo XEPA. KV = EXATAMENTE a estética das peças do Thobias (cartaz serigráfico em papel creme, vermelho + azul + teal, sobreposição de tinta, títulos com sombra azul-clara). Use ao criar posts, cartazes, rótulos, cardápios, ilustrações ou qualquer peça do OPCV. Traz paleta medida nos PSDs, fontes exatas e alternativas, 4 modelos de peça com medidas, guia de estilo de ilustração, prompt pronto (pt-BR/EN) e referências para anexar.
 ---
 
 # KV · Ó Pro Cê Vê (OPCV)
 
-**Boteco mineiro contemporâneo** · a boemia de Belo Horizonte na Vila Buarque. **Melhor boteco de SP, voto popular 2026.**
-Chef e sócio: Bruno Perial. Instagram: **@opcv.uai** · Endereço: **R. Jaguaribe, 520 - Vila Buarque, São Paulo**.
+**Buteco belo-horizontino em São Paulo** · a boemia de Belo Horizonte na Vila Buarque. **Melhor boteco de SP, voto popular 2026.**
+Chef e sócio: Bruno Perial. Instagram: **@opcv.uai** · Endereço: **R. Jaguaribe, 522 - Vila Buarque, São Paulo**.
 
 Assets: `marcas/opcv/` · tokens prontos: `marcas/opcv/tokens.css`
 Fonte da verdade (11/10/2026): as peças do **Thobias** em Drive falecomxepa `GRUPO XEPA/OPCV/MARCA/2026/POSTS/` (`post1.psd` a `post4.psd`, `rotulo_03.pdf`). Os PSDs não vão para este repositório público (peça ao Grupo XEPA).
 
 > Pedido do dono: **"atualizar o KV para ficar EXATAMENTE o que o Thobias criou, exatamente essa estética"** e **"quando for pedida uma ilustração ou qualquer coisa, respeitar EXATAMENTE esse estilo e traço igual das peças do KV; precisa ser idêntico ao estilo que o Thobias aplicou"**.
+
+## Regras da casa (28/12/2026)
+- **"Buteco" com u**, sempre. Assinatura: **"Buteco belo-horizontino em São Paulo"**.
+- **Logo em toda peça.**
+- **Endereço: R. Jaguaribe, 522.** As peças de referência do Thobias trazem o número antigo, 520: copiar o estilo, nunca o número.
+- **Sem reserva**, por ordem de chegada. Nunca escrever "reserve".
+- **Composição:** a arte parece um cartaz colado na parede, tirada dos quatro modelos do Thobias. Letra com textura de tinta, como pintada à mão.
+- **Vídeo:** abre dizendo o assunto e fecha com serviço (endereço, horário, redes). Trilha de **samba com balanço**, nunca música de meditação, e uma diferente por vídeo. Efeito sonoro só de gravação real.
+- **Nomes do cardápio com duplo sentido:** falar com cara de inocente, sem explicar a piada.
+- **Pessoas:** Bruno Perial é o chef. Lierson aparece como dono do restaurante, nunca como chef.
+- **Ilustrações prontas:** `marcas/opcv/ilustracoes/` (49 elementos e a fachada). Olhar ali antes de gerar outra. Modelo de vídeo em `marcas/opcv/video/`.
 
 ## Essência e tom de voz
 - Baixa gastronomia com orgulho: pratos clássicos, receitas populares, memória afetiva. Comida direta, honesta, pra compartilhar.
@@ -68,7 +79,7 @@ Classes prontas no `tokens.css`: `.opcv-titulo` (Modesto 700 + sombra), `.opcv-c
 - **OPCV gigante** arqueado em vermelho (`opcv-gigante-vermelho.png`, Multiplicação): largura 73% (x 14–87%), y 21–49%.
 - **Objeto-herói** (garrafa) em serigrafia azul `#17a4de`, vertical, centralizado: largura 27%, altura 82% (y 9–91%); passa **por cima/por baixo** do OPCV e cria a sobreposição escura nas letras.
 - **Objeto secundário** (copo lagoinha: traço vermelho `#f3433b` + cerveja amarela `#ffdb3f` com falhas) no canto inferior esquerdo, sobrepondo a base do herói: x 17–41%, y 62–89% (`copo-lagoinha-cerveja.png`).
-- **Endereço** em 2 linhas, vermelho, Futura Condensed/Oswald, alinhado à esquerda do bloco em x 65–82%, y 82–87%: "R. Jaguaribe, 520" (100%) / "Vila Buarque, São Paulo" (70%).
+- **Endereço** em 2 linhas, vermelho, Futura Condensed/Oswald, alinhado à esquerda do bloco em x 65–82%, y 82–87%: "R. Jaguaribe, 522" (100%) / "Vila Buarque, São Paulo" (70%).
 - Marca de terceiro (cerveja patrocinadora) só com contrato; sem patrocinador, o herói é garrafa/copo **sem rótulo de marca** (rótulo com "OPCV" ou liso).
 
 ### Modelo B · "DOMINGO das 12h00 às 12h00" (moldura azul + oval creme + prato) · ref. `kv/opcv_kv_post2.jpg`
@@ -124,10 +135,10 @@ Análise das camadas dos PSDs e de recortes ampliados 2–3× das peças finais 
 
 ### Prompt pronto para ilustração/peça (o sistema cola automaticamente)
 **pt-BR**
-> Ilustração no estilo de cartaz serigráfico (silk-screen/risografia) do boteco Ó Pro Cê Vê, idêntica às imagens de referência anexadas. Cores chapadas e sem gradiente, só estas tintas: vermelho #EA4136, azul #17A4DE (ou azul #00ABE3 de fundo), azul-claro #71C7CB, teal #378793, amarelo #FFDB3F apenas para cerveja, sobre papel creme #F6F6EA com grão fino. Use no máximo 3 tintas além do creme. As tintas se sobrepõem em multiplicação: onde o azul cruza o vermelho fica quase preto (#353A3D). Traço de contorno feito à mão, irregular, com falhas de tinta, respingos, pontinhos soltos e registro levemente desalinhado entre preenchimento e contorno; meio-tom pontilhado só no corpo do objeto. Objeto frontal, grande, ocupando boa parte da peça, podendo ser cortado pela borda. Sem luz modelada, sem sombra suave, sem 3D, sem brilho, sem fotorrealismo, sem contorno vetorial perfeito, sem marcas de terceiros. Tema: [DESCREVA O OBJETO/PRATO/BEBIDA]. [Se for peça completa: siga o modelo (A/B/C/D) do KV, com título em CAIXA ALTA vermelho condensado serifado com sombra azul-clara dura deslocada para baixo à direita, texto de apoio em script vermelho e endereço "R. JAGUARIBE, 520 - VILA BUARQUE, SÃO PAULO" em caixa alta espaçada, formato 4:5.]
+> Ilustração no estilo de cartaz serigráfico (silk-screen/risografia) do buteco Ó Pro Cê Vê, idêntica às imagens de referência anexadas. Cores chapadas e sem gradiente, só estas tintas: vermelho #EA4136, azul #17A4DE (ou azul #00ABE3 de fundo), azul-claro #71C7CB, teal #378793, amarelo #FFDB3F apenas para cerveja, sobre papel creme #F6F6EA com grão fino. Use no máximo 3 tintas além do creme. As tintas se sobrepõem em multiplicação: onde o azul cruza o vermelho fica quase preto (#353A3D). Traço de contorno feito à mão, irregular, com falhas de tinta, respingos, pontinhos soltos e registro levemente desalinhado entre preenchimento e contorno; meio-tom pontilhado só no corpo do objeto. Objeto frontal, grande, ocupando boa parte da peça, podendo ser cortado pela borda. Sem luz modelada, sem sombra suave, sem 3D, sem brilho, sem fotorrealismo, sem contorno vetorial perfeito, sem marcas de terceiros. Tema: [DESCREVA O OBJETO/PRATO/BEBIDA]. [Se for peça completa: siga o modelo (A/B/C/D) do KV, com título em CAIXA ALTA vermelho condensado serifado com sombra azul-clara dura deslocada para baixo à direita, texto de apoio em script vermelho e endereço "R. JAGUARIBE, 522 - VILA BUARQUE, SÃO PAULO" em caixa alta espaçada, formato 4:5.]
 
 **English**
-> Illustration in the silk-screen / risograph poster style of the Ó Pro Cê Vê bar, identical to the attached reference images. Flat colors, no gradients, only these inks: red #EA4136, blue #17A4DE (or background blue #00ABE3), light aqua #71C7CB, teal #378793, yellow #FFDB3F for beer only, on cream paper #F6F6EA with fine grain. Max 3 inks plus cream. Inks overprint in multiply: where blue crosses red it turns almost black (#353A3D). Hand-drawn irregular outline with ink dropouts, specks, splatter and slight misregistration between fill and outline; stippled halftone only inside the object. Subject frontal and large, filling most of the frame, may be cropped by the edge. No modeled lighting, no soft shadows, no 3D, no gloss, no photorealism, no clean vector outlines, no third-party logos. Subject: [DESCRIBE THE OBJECT/DISH/DRINK]. [For a full piece: follow KV layout (A/B/C/D), headline in red condensed wedge-serif ALL CAPS with a hard light-aqua drop shadow offset down-right, red script supporting text, address "R. JAGUARIBE, 520 - VILA BUARQUE, SÃO PAULO" in widely tracked caps, 4:5 format.]
+> Illustration in the silk-screen / risograph poster style of the Ó Pro Cê Vê bar, identical to the attached reference images. Flat colors, no gradients, only these inks: red #EA4136, blue #17A4DE (or background blue #00ABE3), light aqua #71C7CB, teal #378793, yellow #FFDB3F for beer only, on cream paper #F6F6EA with fine grain. Max 3 inks plus cream. Inks overprint in multiply: where blue crosses red it turns almost black (#353A3D). Hand-drawn irregular outline with ink dropouts, specks, splatter and slight misregistration between fill and outline; stippled halftone only inside the object. Subject frontal and large, filling most of the frame, may be cropped by the edge. No modeled lighting, no soft shadows, no 3D, no gloss, no photorealism, no clean vector outlines, no third-party logos. Subject: [DESCRIBE THE OBJECT/DISH/DRINK]. [For a full piece: follow KV layout (A/B/C/D), headline in red condensed wedge-serif ALL CAPS with a hard light-aqua drop shadow offset down-right, red script supporting text, address "R. JAGUARIBE, 522 - VILA BUARQUE, SÃO PAULO" in widely tracked caps, 4:5 format.]
 
 **Anexar junto ao pedido (nesta ordem):**
 1. `marcas/opcv/kv/referencias-estilo/opcv-zoom-copo-lagoinha-serigrafia.jpg` (traço, falhas, registro, amarelo)
@@ -145,7 +156,7 @@ Extras: `opcv-zoom-copo-chopp-serigrafia.jpg`, `opcv-zoom-moldura-borda-irregula
 - `imagens/`: fotos da casa e dos pratos (`opcv-g-*.webp`, `opcv-prato-quiabo.webp`), chef `bruno-perial-oficial.webp`, cartazes do site `opcv-cartaz1–4.webp` (= peças A–D), copos/garrafa recortados (`opcv-amstel.webp`, `opcv-garrafa-copo.webp`: têm marca de terceiro, só usar com contrato do patrocinador), OG `opcv-og.jpg`.
 
 ## Regras rápidas
-- Sempre papel creme com grão; sempre uma das 4 composições; sempre o endereço.
+- Sempre papel creme com grão; sempre uma das 4 composições; sempre o logo e o endereço.
 - Humor mineiro no texto; nunca formal nem "gourmet".
 - Marca de cerveja/patrocinador só com contrato vigente e logo oficial; nas peças sem patrocínio, objetos sem marca.
 - Não usar verde do XEPA/Xodó, nem as fontes do XEPA (Harmond, Brandon).
