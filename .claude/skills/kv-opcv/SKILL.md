@@ -18,7 +18,7 @@ Fonte da verdade (11/10/2026): as peças do **Thobias** em Drive falecomxepa `GR
 - **Logo em toda peça.**
 - **Endereço: R. Jaguaribe, 522.** As peças de referência do Thobias trazem o número antigo, 520: copiar o estilo, nunca o número.
 - **Sem reserva**, por ordem de chegada. Nunca escrever "reserve".
-- **Composição:** a arte parece um cartaz colado na parede, tirada dos quatro modelos do Thobias. Letra com textura de tinta, como pintada à mão.
+- **Composição:** a arte parece um cartaz colado na parede, tirada dos quatro modelos do Thobias. Letra firme, com a borda miúda de impressão dos PSDs, sem tremido nem riscado.
 - **Vídeo:** abre dizendo o assunto e fecha com serviço (endereço, horário, redes). Trilha de **samba com balanço**, nunca música de meditação, e uma diferente por vídeo. Efeito sonoro só de gravação real.
 - **Nomes do cardápio com duplo sentido:** falar com cara de inocente, sem explicar a piada.
 - **Pessoas:** Bruno Perial é o chef. Lierson aparece como dono do restaurante, nunca como chef.
