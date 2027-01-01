@@ -1,0 +1,15 @@
+# RAIZ STUDIO — editor local multicamadas
+## Decisão de arquitetura
+Reutilizar Hyperframes Studio e seu editor visual nativo como base, não construir um NLE do zero. Inspecionar versão instalada e documentação https://github.com/heygen-com/hyperframes/blob/main/docs/studio/index.mdx e docs/packages/studio.mdx. Usar preview nativo (npx hyperframes preview, validar flags na versão local). Integrar Claude Code e skill oficial. Artifact no Claude é a porta de entrada; se sandbox não permitir mídia local ou integração, abrir editor local no navegador/desktop sem VPS. Não fingir conexão.
+## Entrada
+Apenas link autenticado Google Drive ou pasta local, vinheta sim/não (padrão sim). Baixar via acesso autorizado, preservar originais, ordenar numericamente a partir de 1. Aplicar FOLDER-WORKFLOW.md. Não exigir briefing.
+## Projeto antes do MP4
+Gerar projeto Hyperframes nativo com fontes locais e elementos selecionáveis, IDs estáveis, início/duração/trim, ordem de sobreposição, mídia e propriedades. Separar vídeo base, B-roll, motion/vinheta, inserts, legendas, fundos, voz, música, SFX e ambiência. Evitar flatten, não queimar legendas ou motion no vídeo principal. Preservar vínculo voz/vídeo e sincronismo. Vinheta aprovada pode ser clipe independente.
+## Editor
+Reutilizar EditorShell, NLEPreview, Timeline, PropertyPanel e FileTree quando suportados. Layout biblioteca esquerda, preview vertical central, propriedades direita, timeline inferior. Exigir seleção, seek, trim, split, mover overlays, substituição de mídia, edição de texto, volume/mute, undo/redo, autosave e exportação. Verificar recursos nativos; implementar ausências com APIs suportadas, não prometer compatibilidade sem teste. Bloquear reordenação da narrativa principal por padrão, permitir edição humana deliberada com confirmação. Exibir legendas como cues editáveis e formas de onda quando suportadas. Biblioteca RAIZ com presets e assets oficiais, guias seguras.
+## Claude
+Permitir revisão contextual de elemento selecionado, usando ID, timecode e propriedades. Alterações devem atualizar projeto fonte, não somente preview; validar e salvar versão. Comando de edição estruturado, não shell arbitrário. Preflight de assets e runtime. Sem credenciais no GitHub.
+## Entrega
+Abrir automaticamente projeto no Studio após primeira edição, antes de render final. Salvar projeto portátil, manifesto, EDL, SRT, fontes, QA. Exportar MP4 1080x1920/30fps H264 AAC apenas quando editor solicitar. Testar alterações de legenda, B-roll, áudio e duração persistindo após fechar/reabrir, e verificar render final correspondente. Sem VPS, sem publicação automática. Distribuir instalador/configuração versionada para dois computadores; cada editor autentica Drive e Claude individualmente. Não enviar brutos externos sem autorização.
+## Status
+Especificação de integração, não implementação testada. KV oficial e vinheta RAIZ aprovada, sound cues, ambiente Claude/Hyperframes local ainda precisam ser verificados.
