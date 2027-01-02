@@ -1,2 +1,9 @@
 *.psd
 .DS_Store
+
+# segredos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
